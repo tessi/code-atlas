@@ -43,7 +43,7 @@ sha2 = "0.11"
 syn = { version = "3.0", features = ["full", "visit"] }
 tempfile = "3.24"
 tiny-skia = "0.12"
-wgpu = "30.0"
+wgpu = "31.0"
 zlib-rs = { version = "0.6", default-features = false, features = ["std"] }
 
 [profile.release]
